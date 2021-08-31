@@ -1,0 +1,5 @@
+Existem muitas Startups que precisam de investimento e publicidade e existem muitas pessoas que querem investir mas não tem muito dinheiro para fazer grandes investimentos ou não conhecem o mercado de ações.
+O produto seria uma plataforma ( app ou site) onde haverá o encontro entre as Startups que necessitam de investimento e pessoas dispostas a investir, além da parte financeira as Startups serão vistas por mais gente aumentando sua publicidade e as pessoas conhecerão negócios e  produtos novos.
+Os usuários serão Startups e pessoas que querem investir ou conhecer projetos novos.
+Para o desenvolvimento será necessário criar a plataforma sendo mobile ou web, criar uma base de dados para as Startups, fazer o marketing e a manutenção da plataforma e testar a interação entre empresas e investidores.
+Os riscos seriam fazer uma plataforma mal feita ou cheia de bugs, falha no marketing, startups não acharem a plataforma útil ou os usuários simplesmente não gostarem.
